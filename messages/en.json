@@ -1,0 +1,40 @@
+{
+  "Index": {
+    "title": "Where Coffee Love Meets Sweet Moments",
+    "subtitle": "An artistic fusion of French pastry heritage and elite specialty coffee in the heart of Amman.",
+    "cta": "Explore Our Creations",
+    "scrollDown": "Scroll Down",
+    "signatureTitle": "Signature Creations",
+    "signatureSub": "Indulge in our masterfully crafted pastries, where pure passion meets meticulous pastry art.",
+    "viewFullMenu": "View Our Full Menu",
+    "aboutTitle": "The Art of Pastries",
+    "aboutText1": "At Praliné Pâtisserie, we believe that every pastry is a canvas of pure art. Combining classical French culinary techniques with the finest global ingredients, our master bakers design sweet moments that celebrate flavor, texture, and visual elegance.",
+    "aboutText2": "Every cup of specialty coffee we brew and every buttery croissant we flake is a testament to our commitment to luxury and perfection. We invite you to experience Amman's premium pastry sanctuary.",
+    "feature1Title": "Premium Butter",
+    "feature1Desc": "100% pure Normandy butter for unparalleled flakiness and aroma.",
+    "feature2Title": "Valrhona Chocolate",
+    "feature2Desc": "Decadent dark and milk chocolates sourced from the finest estates.",
+    "feature3Title": "Specialty Coffee",
+    "feature3Desc": "Single-origin Arabica beans roasted locally with precision.",
+    "galleryTitle": "Pastry Gallery",
+    "gallerySub": "A visual journey through our exquisite, hand-crafted masterpieces.",
+    "contactTitle": "Visit the Sanctuary",
+    "contactSub": "Find us at Al-Ezz Ben Abd As-Salam St., Amman, or reach out to pre-order your next sweet moment.",
+    "hours": "Daily: 8:00 AM – 11:30 PM",
+    "phone": "0795793002",
+    "address": "Abdeen International Complex, Amman, Jordan",
+    "formName": "Your Name",
+    "formEmail": "Your Email",
+    "formMsg": "Special Request or Inquiry",
+    "formSubmit": "Send Inquiry",
+    "formSending": "Sending...",
+    "formSuccess": "Thank you! We've received your request."
+  },
+  "Navigation": {
+    "home": "Home",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "about": "About",
+    "contact": "Contact"
+  }
+}
